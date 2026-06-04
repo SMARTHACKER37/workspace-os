@@ -78,3 +78,11 @@ with tab3:
     else:
         st.info("No financial records logged yet.")
     conn.close()
+hide_style = """
+            <style>
+            #MainMenu {visibility: hidden;}
+            footer {visibility: hidden;}
+            header {visibility: hidden;}
+            </style>
+            """
+st.markdown(hide_style, unsafe_allow_html=True)
